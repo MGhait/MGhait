@@ -11,7 +11,6 @@ I build Laravel backends: REST APIs, token auth, Eloquent data models, and admin
 ## Selected projects
 
 - **Gadget Guru API** ([repo](https://github.com/MGhait/gadget-guru-api)): Laravel 11 REST API for identifying integrated circuits, with Sanctum auth, OTP password reset, a Filament admin panel and nearby-store search. My graduation project.
-- **Lab test management** ([repo](https://github.com/MGhait/military-project)): Laravel 12 and Filament application for a medical laboratory, schema and relations first.
 - **Category CRUD with tests** ([repo](https://github.com/MGhait/unit_test)): Laravel 12 API and web CRUD with 42 tests across three PHPUnit suites.
 - **Portfolio site with a Livewire dashboard** ([repo](https://github.com/MGhait/digitalProject)): Laravel 11 and Livewire 3 public site with a ten-module admin dashboard.
 - **GitHub Actions practice lab** ([repo](https://github.com/MGhait/ci-cd-project)): 22 workflows, from events and matrix builds to custom composite actions, plus PDF generation with dompdf.
